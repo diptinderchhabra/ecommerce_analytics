@@ -1,0 +1,23 @@
+
+# Name your project! Project names should contain only lowercase characters
+# and underscores. A good package name should reflect your organization's
+# name or the intended use of these models
+name: 'ecommerce_analytics'
+version: '1.0.0'
+
+# This setting configures which "profile" dbt uses for this project.
+profile: 'ecommerce_analytics'
+
+
+model-paths: ["models"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+asset-paths: ["assets"]
+seeds:
+  ecommerce_analytics:
+    my_seed:
+      schema: external_stage_ecommerce
+      quote_columns: false
+
+clean-targets:         # directories to be removed by `dbt clean`
+  - "target"

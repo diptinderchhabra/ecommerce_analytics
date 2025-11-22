@@ -1,0 +1,663 @@
+[0m12:04:53.714461 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000200681A8FB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020067628F20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020065137800>]}
+
+
+============================== 12:04:53.718520 | 6369e562-f944-4b1c-9302-e3a4fa157c07 ==============================
+[0m12:04:53.718520 [info ] [MainThread]: Running with dbt=1.10.13
+[0m12:04:53.719633 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'target_path': 'None', 'no_print': 'None', 'invocation_command': 'dbt init', 'cache_selected_only': 'False', 'warn_error': 'None', 'log_path': 'logs', 'partial_parse': 'True', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'use_experimental_parser': 'False', 'version_check': 'True', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\diptinder.chhabra\\.dbt', 'use_colors': 'True', 'printer_width': '80', 'write_json': 'True'}
+[0m12:05:15.261399 [debug] [MainThread]: Starter project path: C:\Users\diptinder.chhabra\courses\dbtlearning\dbtenv\Lib\site-packages\dbt\include\starter_project
+[0m12:05:15.297069 [info ] [MainThread]: 
+Your new dbt project "ecommerce_analytics" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m12:05:15.298047 [info ] [MainThread]: Setting up your profile.
+[0m12:06:22.715508 [info ] [MainThread]: Profile ecommerce_analytics written to C:\Users\diptinder.chhabra\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m12:06:22.717558 [debug] [MainThread]: Command `dbt init` succeeded at 12:06:22.717558 after 89.18 seconds
+[0m12:06:22.717558 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020067D60350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002006A3B1040>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002006A0DF530>]}
+[0m12:06:22.718557 [debug] [MainThread]: Flushing usage events
+[0m12:06:23.290607 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:07:08.846399 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002887C535B80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002887F5D4AD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028800510380>]}
+
+
+============================== 12:07:08.850404 | 099cf98d-09e4-4474-b157-acf8aaf91809 ==============================
+[0m12:07:08.850404 [info ] [MainThread]: Running with dbt=1.10.13
+[0m12:07:08.851286 [debug] [MainThread]: running dbt with arguments {'write_json': 'True', 'invocation_command': 'dbt debug', 'log_format': 'default', 'printer_width': '80', 'no_print': 'None', 'warn_error': 'None', 'log_path': 'logs', 'partial_parse': 'True', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'use_experimental_parser': 'False', 'version_check': 'True', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\diptinder.chhabra\\.dbt', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None'}
+[0m12:07:08.883154 [info ] [MainThread]: dbt version: 1.10.13
+[0m12:07:08.885149 [info ] [MainThread]: python version: 3.12.7
+[0m12:07:08.886150 [info ] [MainThread]: python path: C:\Users\diptinder.chhabra\courses\dbtlearning\dbtenv\Scripts\python.exe
+[0m12:07:08.886150 [info ] [MainThread]: os info: Windows-11-10.0.22631-SP0
+[0m12:07:08.890147 [info ] [MainThread]: Using profiles dir at C:\Users\diptinder.chhabra\.dbt
+[0m12:07:08.891148 [info ] [MainThread]: Using profiles.yml file at C:\Users\diptinder.chhabra\.dbt\profiles.yml
+[0m12:07:08.892151 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\diptinder.chhabra\courses\dbtlearning\ecommerce_analytics\dbt_project.yml
+[0m12:07:08.893156 [info ] [MainThread]: Configuration:
+[0m12:07:08.893156 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m12:07:08.894149 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m12:07:08.895149 [info ] [MainThread]: Required dependencies:
+[0m12:07:08.895149 [debug] [MainThread]: Executing "git --help"
+[0m12:07:08.985372 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m12:07:08.985372 [debug] [MainThread]: STDERR: "b''"
+[0m12:07:08.986437 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m12:07:08.986437 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m12:07:08.987376 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m12:07:08.987376 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  The profile 'dbt_training_nov2025' does not have a target named 'UAT'. The valid target names for this profile are:
+   - dev
+
+Runtime Error
+  The profile 'ecommerce_analytics' does not have a target named 'UAT'. The valid target names for this profile are:
+   - dev
+
+
+[0m12:07:08.988448 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\diptinder.chhabra\courses\dbtlearning\ecommerce_analytics\dbt_project.yml> not found
+
+[0m12:07:08.989646 [debug] [MainThread]: Command `dbt debug` failed at 12:07:08.989646 after 0.32 seconds
+[0m12:07:08.989646 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028800338170>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002887FDD0920>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002887FDD2FC0>]}
+[0m12:07:08.990742 [debug] [MainThread]: Flushing usage events
+[0m12:07:09.579068 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:09:07.015347 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000267A22AF200>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002679F967950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000267A21FC170>]}
+
+
+============================== 12:09:07.020346 | cf1b2675-c54f-4da2-af17-4a92a10f9e5c ==============================
+[0m12:09:07.020346 [info ] [MainThread]: Running with dbt=1.10.13
+[0m12:09:07.021346 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'printer_width': '80', 'target_path': 'None', 'use_colors': 'True', 'no_print': 'None', 'warn_error': 'None', 'indirect_selection': 'eager', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_path': 'logs', 'version_check': 'True', 'use_experimental_parser': 'False', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\diptinder.chhabra\\.dbt', 'invocation_command': 'dbt debug', 'cache_selected_only': 'False', 'write_json': 'True'}
+[0m12:09:07.044354 [info ] [MainThread]: dbt version: 1.10.13
+[0m12:09:07.045742 [info ] [MainThread]: python version: 3.12.7
+[0m12:09:07.046262 [info ] [MainThread]: python path: C:\Users\diptinder.chhabra\courses\dbtlearning\dbtenv\Scripts\python.exe
+[0m12:09:07.046262 [info ] [MainThread]: os info: Windows-11-10.0.22631-SP0
+[0m12:09:07.049292 [info ] [MainThread]: Using profiles dir at C:\Users\diptinder.chhabra\.dbt
+[0m12:09:07.049292 [info ] [MainThread]: Using profiles.yml file at C:\Users\diptinder.chhabra\.dbt\profiles.yml
+[0m12:09:07.050272 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\diptinder.chhabra\courses\dbtlearning\ecommerce_analytics\dbt_project.yml
+[0m12:09:07.050272 [info ] [MainThread]: Configuration:
+[0m12:09:07.051286 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m12:09:07.051286 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m12:09:07.052273 [info ] [MainThread]: Required dependencies:
+[0m12:09:07.052273 [debug] [MainThread]: Executing "git --help"
+[0m12:09:07.149884 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m12:09:07.149884 [debug] [MainThread]: STDERR: "b''"
+[0m12:09:07.150993 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m12:09:07.150993 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m12:09:07.151889 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m12:09:07.151889 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  The profile 'dbt_training_nov2025' does not have a target named 'UAT'. The valid target names for this profile are:
+   - dev
+   - uat
+
+Runtime Error
+  The profile 'ecommerce_analytics' does not have a target named 'UAT'. The valid target names for this profile are:
+   - dev
+   - uat
+
+
+[0m12:09:07.152886 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\diptinder.chhabra\courses\dbtlearning\ecommerce_analytics\dbt_project.yml> not found
+
+[0m12:09:07.153885 [debug] [MainThread]: Command `dbt debug` failed at 12:09:07.153885 after 0.31 seconds
+[0m12:09:07.154978 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000267A217D700>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002679F8900E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000267A28DD880>]}
+[0m12:09:07.155886 [debug] [MainThread]: Flushing usage events
+[0m12:09:07.890943 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:11:06.929709 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023E5CF56B70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023E5A467830>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023E5D05C0B0>]}
+
+
+============================== 12:11:06.934709 | 6937c7a2-59df-4246-9fa9-d61d7ce326fe ==============================
+[0m12:11:06.934709 [info ] [MainThread]: Running with dbt=1.10.13
+[0m12:11:06.935709 [debug] [MainThread]: running dbt with arguments {'target_path': 'None', 'use_colors': 'True', 'printer_width': '80', 'profiles_dir': 'C:\\Users\\diptinder.chhabra\\.dbt', 'no_print': 'None', 'warn_error': 'None', 'static_parser': 'True', 'partial_parse': 'True', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'log_path': 'C:\\Users\\diptinder.chhabra\\courses\\dbtlearning\\ecommerce_analytics\\logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'version_check': 'True', 'use_experimental_parser': 'False', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'log_format': 'default', 'invocation_command': 'dbt debug', 'cache_selected_only': 'False', 'write_json': 'True'}
+[0m12:11:06.958799 [info ] [MainThread]: dbt version: 1.10.13
+[0m12:11:06.959714 [info ] [MainThread]: python version: 3.12.7
+[0m12:11:06.959714 [info ] [MainThread]: python path: C:\Users\diptinder.chhabra\courses\dbtlearning\dbtenv\Scripts\python.exe
+[0m12:11:06.960715 [info ] [MainThread]: os info: Windows-11-10.0.22631-SP0
+[0m12:11:06.964580 [info ] [MainThread]: Using profiles dir at C:\Users\diptinder.chhabra\.dbt
+[0m12:11:06.965536 [info ] [MainThread]: Using profiles.yml file at C:\Users\diptinder.chhabra\.dbt\profiles.yml
+[0m12:11:06.966529 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\diptinder.chhabra\courses\dbtlearning\ecommerce_analytics\dbt_project.yml
+[0m12:11:07.055014 [info ] [MainThread]: Configuration:
+[0m12:11:07.056972 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m12:11:07.057974 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m12:11:07.057974 [info ] [MainThread]: Required dependencies:
+[0m12:11:07.058977 [debug] [MainThread]: Executing "git --help"
+[0m12:11:07.146587 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m12:11:07.147590 [debug] [MainThread]: STDERR: "b''"
+[0m12:11:07.147590 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m12:11:07.148589 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m12:11:07.149591 [info ] [MainThread]: [31m1 check failed:[0m
+[0m12:11:07.149591 [info ] [MainThread]: Profile loading failed for the following reason:
+Runtime Error
+  The profile 'ecommerce_analytics' does not have a target named 'UAT'. The valid target names for this profile are:
+   - dev
+   - uat
+
+
+[0m12:11:07.150640 [debug] [MainThread]: Command `dbt debug` failed at 12:11:07.150640 after 0.39 seconds
+[0m12:11:07.151590 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023E5CEB8770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023E5CC299A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023E5A467830>]}
+[0m12:11:07.151590 [debug] [MainThread]: Flushing usage events
+[0m12:11:07.869751 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:12:38.870690 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012E478285F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012E47323680>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012E46FF49E0>]}
+
+
+============================== 12:12:38.873709 | 43a92cc1-2b5b-4c88-81f1-2a98849d82b9 ==============================
+[0m12:12:38.873709 [info ] [MainThread]: Running with dbt=1.10.13
+[0m12:12:38.874791 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'no_print': 'None', 'write_json': 'True', 'use_colors': 'True', 'profiles_dir': 'C:\\Users\\diptinder.chhabra\\.dbt', 'warn_error': 'None', 'log_path': 'C:\\Users\\diptinder.chhabra\\courses\\dbtlearning\\ecommerce_analytics\\logs', 'partial_parse': 'True', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager', 'version_check': 'True', 'use_experimental_parser': 'False', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'log_format': 'default', 'invocation_command': 'dbt debug', 'cache_selected_only': 'False', 'target_path': 'None'}
+[0m12:12:38.892794 [info ] [MainThread]: dbt version: 1.10.13
+[0m12:12:38.893806 [info ] [MainThread]: python version: 3.12.7
+[0m12:12:38.894691 [info ] [MainThread]: python path: C:\Users\diptinder.chhabra\courses\dbtlearning\dbtenv\Scripts\python.exe
+[0m12:12:38.895707 [info ] [MainThread]: os info: Windows-11-10.0.22631-SP0
+[0m12:12:38.900721 [info ] [MainThread]: Using profiles dir at C:\Users\diptinder.chhabra\.dbt
+[0m12:12:38.901289 [info ] [MainThread]: Using profiles.yml file at C:\Users\diptinder.chhabra\.dbt\profiles.yml
+[0m12:12:38.901289 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\diptinder.chhabra\courses\dbtlearning\ecommerce_analytics\dbt_project.yml
+[0m12:12:38.993546 [info ] [MainThread]: Configuration:
+[0m12:12:38.994546 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m12:12:38.995557 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m12:12:38.995557 [info ] [MainThread]: Required dependencies:
+[0m12:12:38.996552 [debug] [MainThread]: Executing "git --help"
+[0m12:12:39.082532 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m12:12:39.082532 [debug] [MainThread]: STDERR: "b''"
+[0m12:12:39.083618 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m12:12:39.084255 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m12:12:39.084912 [info ] [MainThread]: [31m1 check failed:[0m
+[0m12:12:39.085317 [info ] [MainThread]: Profile loading failed for the following reason:
+Runtime Error
+  The profile 'ecommerce_analytics' does not have a target named 'UAT'. The valid target names for this profile are:
+   - dev
+   - uat
+
+
+[0m12:12:39.086323 [debug] [MainThread]: Command `dbt debug` failed at 12:12:39.086323 after 0.39 seconds
+[0m12:12:39.087323 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012E4478B860>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012E47392C90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012E44DC5940>]}
+[0m12:12:39.087323 [debug] [MainThread]: Flushing usage events
+[0m12:12:39.720344 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:13:06.057143 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000254CE12EDE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000254CB5E3F80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000254CEB8D7C0>]}
+
+
+============================== 12:13:06.063143 | f2398811-8be1-497f-afbf-b8cd4c113aaf ==============================
+[0m12:13:06.063143 [info ] [MainThread]: Running with dbt=1.10.13
+[0m12:13:06.064145 [debug] [MainThread]: running dbt with arguments {'target_path': 'None', 'printer_width': '80', 'log_format': 'default', 'no_print': 'None', 'use_colors': 'True', 'warn_error': 'None', 'log_path': 'C:\\Users\\diptinder.chhabra\\courses\\dbtlearning\\ecommerce_analytics\\logs', 'partial_parse': 'True', 'fail_fast': 'False', 'send_anonymous_usage_stats': 'True', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager', 'version_check': 'True', 'use_experimental_parser': 'False', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\diptinder.chhabra\\.dbt', 'invocation_command': 'dbt debug', 'cache_selected_only': 'False', 'write_json': 'True'}
+[0m12:13:06.088313 [info ] [MainThread]: dbt version: 1.10.13
+[0m12:13:06.089310 [info ] [MainThread]: python version: 3.12.7
+[0m12:13:06.090111 [info ] [MainThread]: python path: C:\Users\diptinder.chhabra\courses\dbtlearning\dbtenv\Scripts\python.exe
+[0m12:13:06.090111 [info ] [MainThread]: os info: Windows-11-10.0.22631-SP0
+[0m12:13:06.093627 [info ] [MainThread]: Using profiles dir at C:\Users\diptinder.chhabra\.dbt
+[0m12:13:06.094570 [info ] [MainThread]: Using profiles.yml file at C:\Users\diptinder.chhabra\.dbt\profiles.yml
+[0m12:13:06.094570 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\diptinder.chhabra\courses\dbtlearning\ecommerce_analytics\dbt_project.yml
+[0m12:13:06.185807 [info ] [MainThread]: Configuration:
+[0m12:13:06.186695 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m12:13:06.186695 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m12:13:06.187868 [info ] [MainThread]: Required dependencies:
+[0m12:13:06.188349 [debug] [MainThread]: Executing "git --help"
+[0m12:13:06.281061 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m12:13:06.281061 [debug] [MainThread]: STDERR: "b''"
+[0m12:13:06.282143 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m12:13:06.282143 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m12:13:06.283167 [info ] [MainThread]: [31m1 check failed:[0m
+[0m12:13:06.283987 [info ] [MainThread]: Profile loading failed for the following reason:
+Runtime Error
+  The profile 'ecommerce_analytics' does not have a target named 'UAT'. The valid target names for this profile are:
+   - dev
+   - uat
+
+
+[0m12:13:06.284598 [debug] [MainThread]: Command `dbt debug` failed at 12:13:06.284598 after 0.41 seconds
+[0m12:13:06.285731 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000254CCBEBC20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000254CE680770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000254CF02A5A0>]}
+[0m12:13:06.285731 [debug] [MainThread]: Flushing usage events
+[0m12:13:06.869237 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:13:57.756546 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002585E8B79E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002585ECD7CB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002585ECD7CE0>]}
+
+
+============================== 12:13:57.759567 | cc68c9f1-f545-4351-b55c-86b5db63b88b ==============================
+[0m12:13:57.759567 [info ] [MainThread]: Running with dbt=1.10.13
+[0m12:13:57.760785 [debug] [MainThread]: running dbt with arguments {'profiles_dir': 'C:\\Users\\diptinder.chhabra\\.dbt', 'write_json': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'no_print': 'None', 'warn_error': 'None', 'static_parser': 'True', 'partial_parse': 'True', 'log_path': 'C:\\Users\\diptinder.chhabra\\courses\\dbtlearning\\ecommerce_analytics\\logs', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager', 'version_check': 'True', 'use_experimental_parser': 'False', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'log_format': 'default', 'invocation_command': 'dbt debug', 'printer_width': '80', 'target_path': 'None'}
+[0m12:13:57.782411 [info ] [MainThread]: dbt version: 1.10.13
+[0m12:13:57.783410 [info ] [MainThread]: python version: 3.12.7
+[0m12:13:57.784438 [info ] [MainThread]: python path: C:\Users\diptinder.chhabra\courses\dbtlearning\dbtenv\Scripts\python.exe
+[0m12:13:57.784438 [info ] [MainThread]: os info: Windows-11-10.0.22631-SP0
+[0m12:13:57.787771 [info ] [MainThread]: Using profiles dir at C:\Users\diptinder.chhabra\.dbt
+[0m12:13:57.789026 [info ] [MainThread]: Using profiles.yml file at C:\Users\diptinder.chhabra\.dbt\profiles.yml
+[0m12:13:57.789026 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\diptinder.chhabra\courses\dbtlearning\ecommerce_analytics\dbt_project.yml
+[0m12:13:57.877220 [info ] [MainThread]: Configuration:
+[0m12:13:57.877874 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m12:13:57.878881 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m12:13:57.878881 [info ] [MainThread]: Required dependencies:
+[0m12:13:57.878881 [debug] [MainThread]: Executing "git --help"
+[0m12:13:57.969257 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m12:13:57.969257 [debug] [MainThread]: STDERR: "b''"
+[0m12:13:57.970339 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m12:13:57.970339 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m12:13:57.971293 [info ] [MainThread]: [31m1 check failed:[0m
+[0m12:13:57.971293 [info ] [MainThread]: Profile loading failed for the following reason:
+Runtime Error
+  The profile 'ecommerce_analytics' does not have a target named 'UAT'. The valid target names for this profile are:
+   - dev
+
+
+[0m12:13:57.973313 [debug] [MainThread]: Command `dbt debug` failed at 12:13:57.973313 after 0.38 seconds
+[0m12:13:57.973313 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002585EC04A10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002585EC072F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002585EC06B40>]}
+[0m12:13:57.974343 [debug] [MainThread]: Flushing usage events
+[0m12:13:58.586090 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:14:15.460058 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ED8FBDB860>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ED9268E5A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ED9268C230>]}
+
+
+============================== 12:14:15.464062 | c79dd9ed-03a2-42d5-be7c-dabc5a68b966 ==============================
+[0m12:14:15.464062 [info ] [MainThread]: Running with dbt=1.10.13
+[0m12:14:15.465035 [debug] [MainThread]: running dbt with arguments {'invocation_command': 'dbt debug', 'profiles_dir': 'C:\\Users\\diptinder.chhabra\\.dbt', 'write_json': 'True', 'log_format': 'default', 'cache_selected_only': 'False', 'warn_error': 'None', 'indirect_selection': 'eager', 'fail_fast': 'False', 'log_path': 'C:\\Users\\diptinder.chhabra\\courses\\dbtlearning\\ecommerce_analytics\\logs', 'send_anonymous_usage_stats': 'True', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'use_experimental_parser': 'False', 'version_check': 'True', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'no_print': 'None', 'use_colors': 'True', 'printer_width': '80', 'target_path': 'None'}
+[0m12:14:15.483135 [info ] [MainThread]: dbt version: 1.10.13
+[0m12:14:15.484144 [info ] [MainThread]: python version: 3.12.7
+[0m12:14:15.485035 [info ] [MainThread]: python path: C:\Users\diptinder.chhabra\courses\dbtlearning\dbtenv\Scripts\python.exe
+[0m12:14:15.485035 [info ] [MainThread]: os info: Windows-11-10.0.22631-SP0
+[0m12:14:15.490126 [info ] [MainThread]: Using profiles dir at C:\Users\diptinder.chhabra\.dbt
+[0m12:14:15.490948 [info ] [MainThread]: Using profiles.yml file at C:\Users\diptinder.chhabra\.dbt\profiles.yml
+[0m12:14:15.490948 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\diptinder.chhabra\courses\dbtlearning\ecommerce_analytics\dbt_project.yml
+[0m12:14:15.583984 [info ] [MainThread]: Configuration:
+[0m12:14:15.585011 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m12:14:15.585710 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m12:14:15.586227 [info ] [MainThread]: Required dependencies:
+[0m12:14:15.586227 [debug] [MainThread]: Executing "git --help"
+[0m12:14:15.672055 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m12:14:15.672055 [debug] [MainThread]: STDERR: "b''"
+[0m12:14:15.672055 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m12:14:15.673151 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m12:14:15.674056 [info ] [MainThread]: [31m1 check failed:[0m
+[0m12:14:15.675058 [info ] [MainThread]: Profile loading failed for the following reason:
+Runtime Error
+  The profile 'ecommerce_analytics' does not have a target named 'UAT'. The valid target names for this profile are:
+   - dev
+
+
+[0m12:14:15.676093 [debug] [MainThread]: Command `dbt debug` failed at 12:14:15.676093 after 0.38 seconds
+[0m12:14:15.676093 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ED926097F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ED92608770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ED92C71760>]}
+[0m12:14:15.676093 [debug] [MainThread]: Flushing usage events
+[0m12:14:16.316329 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:20:56.614585 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002507BC87770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002507A0AF410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002507C97DBB0>]}
+
+
+============================== 12:20:56.614585 | aa1d74a1-3ae7-43b1-a870-77b0604e1682 ==============================
+[0m12:20:56.614585 [info ] [MainThread]: Running with dbt=1.10.13
+[0m12:20:56.614585 [debug] [MainThread]: running dbt with arguments {'profiles_dir': 'C:\\Users\\diptinder.chhabra\\.dbt', 'cache_selected_only': 'False', 'write_json': 'True', 'log_format': 'default', 'use_colors': 'True', 'warn_error': 'None', 'static_parser': 'True', 'partial_parse': 'True', 'log_path': 'C:\\Users\\diptinder.chhabra\\courses\\dbtlearning\\ecommerce_analytics\\logs', 'send_anonymous_usage_stats': 'True', 'indirect_selection': 'eager', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'version_check': 'True', 'use_experimental_parser': 'False', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'no_print': 'None', 'invocation_command': 'dbt debug', 'printer_width': '80', 'target_path': 'None'}
+[0m12:20:56.645850 [info ] [MainThread]: dbt version: 1.10.13
+[0m12:20:56.647490 [info ] [MainThread]: python version: 3.12.7
+[0m12:20:56.648011 [info ] [MainThread]: python path: C:\Users\diptinder.chhabra\courses\dbtlearning\dbtenv\Scripts\python.exe
+[0m12:20:56.648011 [info ] [MainThread]: os info: Windows-11-10.0.22631-SP0
+[0m12:20:56.651118 [info ] [MainThread]: Using profiles dir at C:\Users\diptinder.chhabra\.dbt
+[0m12:20:56.651118 [info ] [MainThread]: Using profiles.yml file at C:\Users\diptinder.chhabra\.dbt\profiles.yml
+[0m12:20:56.651118 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\diptinder.chhabra\courses\dbtlearning\ecommerce_analytics\dbt_project.yml
+[0m12:20:56.742426 [info ] [MainThread]: Configuration:
+[0m12:20:56.743628 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m12:20:56.744292 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m12:20:56.744292 [info ] [MainThread]: Required dependencies:
+[0m12:20:56.745418 [debug] [MainThread]: Executing "git --help"
+[0m12:20:56.835322 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m12:20:56.835322 [debug] [MainThread]: STDERR: "b''"
+[0m12:20:56.836414 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m12:20:56.836414 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m12:20:56.837320 [info ] [MainThread]: [31m1 check failed:[0m
+[0m12:20:56.837320 [info ] [MainThread]: Profile loading failed for the following reason:
+Runtime Error
+  The profile 'ecommerce_analytics' does not have a target named 'UAT'. The valid target names for this profile are:
+   - dev
+
+
+[0m12:20:56.838425 [debug] [MainThread]: Command `dbt debug` failed at 12:20:56.838425 after 0.39 seconds
+[0m12:20:56.839408 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002507CB3B470>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002507BC5D8E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002507C5E56A0>]}
+[0m12:20:56.839408 [debug] [MainThread]: Flushing usage events
+[0m12:20:57.432853 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:22:08.908103 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002073FE6DF70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002073D26B7D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002073FA8DC10>]}
+
+
+============================== 12:22:08.908103 | 445d7b32-112b-4055-8934-a7085bf768c2 ==============================
+[0m12:22:08.908103 [info ] [MainThread]: Running with dbt=1.10.13
+[0m12:22:08.908103 [debug] [MainThread]: running dbt with arguments {'cache_selected_only': 'False', 'use_colors': 'True', 'log_format': 'default', 'target_path': 'None', 'profiles_dir': 'C:\\Users\\diptinder.chhabra\\.dbt', 'warn_error': 'None', 'indirect_selection': 'eager', 'partial_parse': 'True', 'log_path': 'C:\\Users\\diptinder.chhabra\\courses\\dbtlearning\\ecommerce_analytics\\logs', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'version_check': 'True', 'use_experimental_parser': 'False', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'no_print': 'None', 'invocation_command': 'dbt debug', 'printer_width': '80', 'write_json': 'True'}
+[0m12:22:08.943581 [info ] [MainThread]: dbt version: 1.10.13
+[0m12:22:08.944594 [info ] [MainThread]: python version: 3.12.7
+[0m12:22:08.945611 [info ] [MainThread]: python path: C:\Users\diptinder.chhabra\courses\dbtlearning\dbtenv\Scripts\python.exe
+[0m12:22:08.945611 [info ] [MainThread]: os info: Windows-11-10.0.22631-SP0
+[0m12:22:08.950208 [info ] [MainThread]: Using profiles dir at C:\Users\diptinder.chhabra\.dbt
+[0m12:22:08.950208 [info ] [MainThread]: Using profiles.yml file at C:\Users\diptinder.chhabra\.dbt\profiles.yml
+[0m12:22:08.950208 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\diptinder.chhabra\courses\dbtlearning\ecommerce_analytics\dbt_project.yml
+[0m12:22:09.064692 [info ] [MainThread]: Configuration:
+[0m12:22:09.065843 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m12:22:09.065843 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m12:22:09.065843 [info ] [MainThread]: Required dependencies:
+[0m12:22:09.067866 [debug] [MainThread]: Executing "git --help"
+[0m12:22:09.162192 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m12:22:09.163230 [debug] [MainThread]: STDERR: "b''"
+[0m12:22:09.164187 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m12:22:09.164187 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m12:22:09.165176 [info ] [MainThread]: [31m1 check failed:[0m
+[0m12:22:09.165945 [info ] [MainThread]: Profile loading failed for the following reason:
+Runtime Error
+  The profile 'ecommerce_analytics' does not have a target named 'UAT'. The valid target names for this profile are:
+   - dev
+   - uat
+
+
+[0m12:22:09.166489 [debug] [MainThread]: Command `dbt debug` failed at 12:22:09.166489 after 0.43 seconds
+[0m12:22:09.166489 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002073FDFF5C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002074153BD10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002073FDFEA80>]}
+[0m12:22:09.167838 [debug] [MainThread]: Flushing usage events
+[0m12:22:09.785674 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:22:37.740231 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000215CD3F44D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000215CCD671D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000215CCECDBE0>]}
+
+
+============================== 12:22:37.746839 | 05b5d162-e2a4-44c5-820e-090032a04059 ==============================
+[0m12:22:37.746839 [info ] [MainThread]: Running with dbt=1.10.13
+[0m12:22:37.746839 [debug] [MainThread]: running dbt with arguments {'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\diptinder.chhabra\\.dbt', 'invocation_command': 'dbt debug', 'target_path': 'None', 'log_format': 'default', 'warn_error': 'None', 'static_parser': 'True', 'fail_fast': 'False', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'log_path': 'C:\\Users\\diptinder.chhabra\\courses\\dbtlearning\\ecommerce_analytics\\logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'use_experimental_parser': 'False', 'version_check': 'True', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'no_print': 'None', 'use_colors': 'True', 'printer_width': '80', 'write_json': 'True'}
+[0m12:22:37.767962 [info ] [MainThread]: dbt version: 1.10.13
+[0m12:22:37.769423 [info ] [MainThread]: python version: 3.12.7
+[0m12:22:37.769423 [info ] [MainThread]: python path: C:\Users\diptinder.chhabra\courses\dbtlearning\dbtenv\Scripts\python.exe
+[0m12:22:37.770433 [info ] [MainThread]: os info: Windows-11-10.0.22631-SP0
+[0m12:22:37.774293 [info ] [MainThread]: Using profiles dir at C:\Users\diptinder.chhabra\.dbt
+[0m12:22:37.774293 [info ] [MainThread]: Using profiles.yml file at C:\Users\diptinder.chhabra\.dbt\profiles.yml
+[0m12:22:37.775219 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\diptinder.chhabra\courses\dbtlearning\ecommerce_analytics\dbt_project.yml
+[0m12:22:37.873058 [info ] [MainThread]: Configuration:
+[0m12:22:37.874059 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m12:22:37.875072 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m12:22:37.875072 [info ] [MainThread]: Required dependencies:
+[0m12:22:37.876055 [debug] [MainThread]: Executing "git --help"
+[0m12:22:37.948763 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m12:22:37.948763 [debug] [MainThread]: STDERR: "b''"
+[0m12:22:37.948763 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m12:22:37.948763 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m12:22:37.948763 [info ] [MainThread]: [31m1 check failed:[0m
+[0m12:22:37.948763 [info ] [MainThread]: Profile loading failed for the following reason:
+Runtime Error
+  The profile 'ecommerce_analytics' does not have a target named 'UAT'. The valid target names for this profile are:
+   - dev
+   - uat
+
+
+[0m12:22:37.948763 [debug] [MainThread]: Command `dbt debug` failed at 12:22:37.948763 after 0.38 seconds
+[0m12:22:37.964280 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000215CD325BB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000215CD0A5940>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000215CD0A7200>]}
+[0m12:22:37.964280 [debug] [MainThread]: Flushing usage events
+[0m12:22:38.512224 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:22:48.879478 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A847911E20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A847E426F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A847719CA0>]}
+
+
+============================== 12:22:48.879478 | 953b7098-9b11-4ad8-90ba-c4c462bfade6 ==============================
+[0m12:22:48.879478 [info ] [MainThread]: Running with dbt=1.10.13
+[0m12:22:48.879478 [debug] [MainThread]: running dbt with arguments {'write_json': 'True', 'no_print': 'None', 'invocation_command': 'dbt debug', 'profiles_dir': 'C:\\Users\\diptinder.chhabra\\.dbt', 'cache_selected_only': 'False', 'warn_error': 'None', 'static_parser': 'True', 'partial_parse': 'True', 'log_path': 'C:\\Users\\diptinder.chhabra\\courses\\dbtlearning\\ecommerce_analytics\\logs', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager', 'version_check': 'True', 'use_experimental_parser': 'False', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'log_format': 'default', 'use_colors': 'True', 'printer_width': '80', 'target_path': 'None'}
+[0m12:22:48.903900 [info ] [MainThread]: dbt version: 1.10.13
+[0m12:22:48.904876 [info ] [MainThread]: python version: 3.12.7
+[0m12:22:48.904876 [info ] [MainThread]: python path: C:\Users\diptinder.chhabra\courses\dbtlearning\dbtenv\Scripts\python.exe
+[0m12:22:48.905967 [info ] [MainThread]: os info: Windows-11-10.0.22631-SP0
+[0m12:22:48.909581 [info ] [MainThread]: Using profiles dir at C:\Users\diptinder.chhabra\.dbt
+[0m12:22:48.909581 [info ] [MainThread]: Using profiles.yml file at C:\Users\diptinder.chhabra\.dbt\profiles.yml
+[0m12:22:48.910481 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\diptinder.chhabra\courses\dbtlearning\ecommerce_analytics\dbt_project.yml
+[0m12:22:48.998293 [info ] [MainThread]: Configuration:
+[0m12:22:48.998293 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m12:22:48.998293 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m12:22:48.998293 [info ] [MainThread]: Required dependencies:
+[0m12:22:48.998293 [debug] [MainThread]: Executing "git --help"
+[0m12:22:49.094573 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m12:22:49.094573 [debug] [MainThread]: STDERR: "b''"
+[0m12:22:49.095662 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m12:22:49.098399 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m12:22:49.099314 [info ] [MainThread]: [31m1 check failed:[0m
+[0m12:22:49.099314 [info ] [MainThread]: Profile loading failed for the following reason:
+Runtime Error
+  The profile 'ecommerce_analytics' does not have a target named 'UAT'. The valid target names for this profile are:
+   - dev
+   - uat
+
+
+[0m12:22:49.101350 [debug] [MainThread]: Command `dbt debug` failed at 12:22:49.101350 after 0.38 seconds
+[0m12:22:49.101350 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A8457AA420>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A847F93D10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A8476AAFC0>]}
+[0m12:22:49.101350 [debug] [MainThread]: Flushing usage events
+[0m12:22:49.576853 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:23:03.339348 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C6A37BBFB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C6A557D7C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C6A5D17FB0>]}
+
+
+============================== 12:23:03.339348 | c299f904-d8ec-4a0e-a4a1-2cc66c9ff9f7 ==============================
+[0m12:23:03.339348 [info ] [MainThread]: Running with dbt=1.10.13
+[0m12:23:03.339348 [debug] [MainThread]: running dbt with arguments {'profiles_dir': 'C:\\Users\\diptinder.chhabra\\.dbt', 'no_print': 'None', 'target_path': 'None', 'printer_width': '80', 'invocation_command': 'dbt debug', 'warn_error': 'None', 'log_path': 'C:\\Users\\diptinder.chhabra\\courses\\dbtlearning\\ecommerce_analytics\\logs', 'partial_parse': 'True', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'version_check': 'True', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'log_format': 'default', 'use_colors': 'True', 'cache_selected_only': 'False', 'write_json': 'True'}
+[0m12:23:03.364807 [info ] [MainThread]: dbt version: 1.10.13
+[0m12:23:03.364807 [info ] [MainThread]: python version: 3.12.7
+[0m12:23:03.364807 [info ] [MainThread]: python path: C:\Users\diptinder.chhabra\courses\dbtlearning\dbtenv\Scripts\python.exe
+[0m12:23:03.364807 [info ] [MainThread]: os info: Windows-11-10.0.22631-SP0
+[0m12:23:03.364807 [info ] [MainThread]: Using profiles dir at C:\Users\diptinder.chhabra\.dbt
+[0m12:23:03.364807 [info ] [MainThread]: Using profiles.yml file at C:\Users\diptinder.chhabra\.dbt\profiles.yml
+[0m12:23:03.376815 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\diptinder.chhabra\courses\dbtlearning\ecommerce_analytics\dbt_project.yml
+[0m12:23:03.480957 [info ] [MainThread]: Configuration:
+[0m12:23:03.480957 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m12:23:03.480957 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m12:23:03.480957 [info ] [MainThread]: Required dependencies:
+[0m12:23:03.480957 [debug] [MainThread]: Executing "git --help"
+[0m12:23:03.571082 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m12:23:03.572176 [debug] [MainThread]: STDERR: "b''"
+[0m12:23:03.572176 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m12:23:03.573082 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m12:23:03.573487 [info ] [MainThread]: [31m1 check failed:[0m
+[0m12:23:03.573487 [info ] [MainThread]: Profile loading failed for the following reason:
+Runtime Error
+  The profile 'ecommerce_analytics' does not have a target named 'UAT'. The valid target names for this profile are:
+   - dev
+   - uat
+
+
+[0m12:23:03.574494 [debug] [MainThread]: Command `dbt debug` failed at 12:23:03.574494 after 0.39 seconds
+[0m12:23:03.574494 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C6A6256EA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C6A68A2570>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C6A42E54C0>]}
+[0m12:23:03.575578 [debug] [MainThread]: Flushing usage events
+[0m12:23:04.131506 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:23:12.122053 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017B7D6F9160>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017B7ACDB3B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017B7D7556D0>]}
+
+
+============================== 12:23:12.122053 | c8e7c82b-bfc1-4aad-a3e6-8799c9a7a38c ==============================
+[0m12:23:12.122053 [info ] [MainThread]: Running with dbt=1.10.13
+[0m12:23:12.122053 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\diptinder.chhabra\\.dbt', 'invocation_command': 'dbt debug', 'target_path': 'None', 'warn_error': 'None', 'static_parser': 'True', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'log_path': 'C:\\Users\\diptinder.chhabra\\courses\\dbtlearning\\ecommerce_analytics\\logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager', 'version_check': 'True', 'use_experimental_parser': 'False', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'no_print': 'None', 'use_colors': 'True', 'printer_width': '80', 'write_json': 'True'}
+[0m12:23:12.137574 [info ] [MainThread]: dbt version: 1.10.13
+[0m12:23:12.153243 [info ] [MainThread]: python version: 3.12.7
+[0m12:23:12.153243 [info ] [MainThread]: python path: C:\Users\diptinder.chhabra\courses\dbtlearning\dbtenv\Scripts\python.exe
+[0m12:23:12.154397 [info ] [MainThread]: os info: Windows-11-10.0.22631-SP0
+[0m12:23:12.155270 [info ] [MainThread]: Using profiles dir at C:\Users\diptinder.chhabra\.dbt
+[0m12:23:12.155270 [info ] [MainThread]: Using profiles.yml file at C:\Users\diptinder.chhabra\.dbt\profiles.yml
+[0m12:23:12.155270 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\diptinder.chhabra\courses\dbtlearning\ecommerce_analytics\dbt_project.yml
+[0m12:23:12.251821 [info ] [MainThread]: Configuration:
+[0m12:23:12.253076 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m12:23:12.253076 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m12:23:12.254360 [info ] [MainThread]: Required dependencies:
+[0m12:23:12.254857 [debug] [MainThread]: Executing "git --help"
+[0m12:23:12.347048 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m12:23:12.348104 [debug] [MainThread]: STDERR: "b''"
+[0m12:23:12.348104 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m12:23:12.349156 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m12:23:12.349156 [info ] [MainThread]: [31m1 check failed:[0m
+[0m12:23:12.350143 [info ] [MainThread]: Profile loading failed for the following reason:
+Runtime Error
+  The profile 'ecommerce_analytics' does not have a target named 'UAT'. The valid target names for this profile are:
+   - dev
+   - uat
+   - target
+
+
+[0m12:23:12.351117 [debug] [MainThread]: Command `dbt debug` failed at 12:23:12.351117 after 0.38 seconds
+[0m12:23:12.352196 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017B7D5B5910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017B7D9E8770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017B7D903470>]}
+[0m12:23:12.352196 [debug] [MainThread]: Flushing usage events
+[0m12:23:12.876884 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:24:54.865212 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020E6AFE54F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020E6E56E090>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020E6E56E0C0>]}
+
+
+============================== 12:24:54.881814 | 3b9fb71d-20c0-4f8a-88a5-e7c2cd91f7d3 ==============================
+[0m12:24:54.881814 [info ] [MainThread]: Running with dbt=1.10.13
+[0m12:24:54.881814 [debug] [MainThread]: running dbt with arguments {'invocation_command': 'dbt debug', 'target_path': 'None', 'profiles_dir': 'C:\\Users\\diptinder.chhabra\\.dbt', 'printer_width': '80', 'log_format': 'default', 'warn_error': 'None', 'indirect_selection': 'eager', 'partial_parse': 'True', 'log_path': 'C:\\Users\\diptinder.chhabra\\courses\\dbtlearning\\ecommerce_analytics\\logs', 'send_anonymous_usage_stats': 'True', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'version_check': 'True', 'use_experimental_parser': 'False', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'no_print': 'None', 'use_colors': 'True', 'cache_selected_only': 'False', 'write_json': 'True'}
+[0m12:24:54.898352 [info ] [MainThread]: dbt version: 1.10.13
+[0m12:24:54.898352 [info ] [MainThread]: python version: 3.12.7
+[0m12:24:54.898352 [info ] [MainThread]: python path: C:\Users\diptinder.chhabra\courses\dbtlearning\dbtenv\Scripts\python.exe
+[0m12:24:54.898352 [info ] [MainThread]: os info: Windows-11-10.0.22631-SP0
+[0m12:24:54.898352 [info ] [MainThread]: Using profiles dir at C:\Users\diptinder.chhabra\.dbt
+[0m12:24:54.898352 [info ] [MainThread]: Using profiles.yml file at C:\Users\diptinder.chhabra\.dbt\profiles.yml
+[0m12:24:54.898352 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\diptinder.chhabra\courses\dbtlearning\ecommerce_analytics\dbt_project.yml
+[0m12:24:54.997850 [info ] [MainThread]: Configuration:
+[0m12:24:54.998857 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m12:24:54.998857 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m12:24:54.999857 [info ] [MainThread]: Required dependencies:
+[0m12:24:55.000858 [debug] [MainThread]: Executing "git --help"
+[0m12:24:55.090825 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m12:24:55.091925 [debug] [MainThread]: STDERR: "b''"
+[0m12:24:55.091925 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m12:24:55.092828 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m12:24:55.092828 [info ] [MainThread]: [31m1 check failed:[0m
+[0m12:24:55.093825 [info ] [MainThread]: Profile loading failed for the following reason:
+Runtime Error
+  The profile 'ecommerce_analytics' does not have a target named 'UAT'. The valid target names for this profile are:
+   - dev
+   - uat
+
+
+[0m12:24:55.094452 [debug] [MainThread]: Command `dbt debug` failed at 12:24:55.094452 after 0.40 seconds
+[0m12:24:55.095503 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020E6E2BD7C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020E6DE6AAB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020E6DE69940>]}
+[0m12:24:55.095503 [debug] [MainThread]: Flushing usage events
+[0m12:24:56.605975 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:29:51.023121 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028F070C7890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028F0A1D5190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028F0A1D6AE0>]}
+
+
+============================== 12:29:51.028483 | 0aa53c8a-6a20-480d-b62a-2d357de480df ==============================
+[0m12:29:51.028483 [info ] [MainThread]: Running with dbt=1.10.13
+[0m12:29:51.028483 [debug] [MainThread]: running dbt with arguments {'use_colors': 'True', 'profiles_dir': 'C:\\Users\\diptinder.chhabra\\.dbt', 'printer_width': '80', 'log_format': 'default', 'write_json': 'True', 'warn_error': 'None', 'static_parser': 'True', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'log_path': 'C:\\Users\\diptinder.chhabra\\courses\\dbtlearning\\ecommerce_analytics\\logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'version_check': 'True', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'no_print': 'None', 'invocation_command': 'dbt debug', 'cache_selected_only': 'False', 'target_path': 'None'}
+[0m12:29:51.048345 [info ] [MainThread]: dbt version: 1.10.13
+[0m12:29:51.048345 [info ] [MainThread]: python version: 3.12.7
+[0m12:29:51.053568 [info ] [MainThread]: python path: C:\Users\diptinder.chhabra\courses\dbtlearning\dbtenv\Scripts\python.exe
+[0m12:29:51.053568 [info ] [MainThread]: os info: Windows-11-10.0.22631-SP0
+[0m12:29:51.054575 [info ] [MainThread]: Using profiles dir at C:\Users\diptinder.chhabra\.dbt
+[0m12:29:51.054575 [info ] [MainThread]: Using profiles.yml file at C:\Users\diptinder.chhabra\.dbt\profiles.yml
+[0m12:29:51.054575 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\diptinder.chhabra\courses\dbtlearning\ecommerce_analytics\dbt_project.yml
+[0m12:29:51.152224 [info ] [MainThread]: Configuration:
+[0m12:29:51.154113 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m12:29:51.154113 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m12:29:51.155179 [info ] [MainThread]: Required dependencies:
+[0m12:29:51.156132 [debug] [MainThread]: Executing "git --help"
+[0m12:29:51.250524 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m12:29:51.251517 [debug] [MainThread]: STDERR: "b''"
+[0m12:29:51.251517 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m12:29:51.252516 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m12:29:51.252516 [info ] [MainThread]: [31m1 check failed:[0m
+[0m12:29:51.253520 [info ] [MainThread]: Profile loading failed for the following reason:
+Runtime Error
+  The profile 'ecommerce_analytics' does not have a target named 'UAT'. The valid target names for this profile are:
+   - dev
+   - uat
+
+
+[0m12:29:51.254584 [debug] [MainThread]: Command `dbt debug` failed at 12:29:51.253520 after 0.40 seconds
+[0m12:29:51.254584 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028F0A2BF2C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028F09E18770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028F09F74440>]}
+[0m12:29:51.254584 [debug] [MainThread]: Flushing usage events
+[0m12:29:51.813518 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:34:40.146087 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023605777530>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000236035BBFB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023605D46B70>]}
+
+
+============================== 12:34:40.151833 | b3dda277-eb92-4ed5-b42f-bb98c8c067bf ==============================
+[0m12:34:40.151833 [info ] [MainThread]: Running with dbt=1.10.13
+[0m12:34:40.151833 [debug] [MainThread]: running dbt with arguments {'invocation_command': 'dbt debug', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\diptinder.chhabra\\.dbt', 'write_json': 'True', 'log_format': 'default', 'warn_error': 'None', 'static_parser': 'True', 'partial_parse': 'True', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_path': 'C:\\Users\\diptinder.chhabra\\courses\\dbtlearning\\ecommerce_analytics\\logs', 'use_experimental_parser': 'False', 'version_check': 'True', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'no_print': 'None', 'use_colors': 'True', 'printer_width': '80', 'target_path': 'None'}
+[0m12:34:40.169131 [info ] [MainThread]: dbt version: 1.10.13
+[0m12:34:40.169131 [info ] [MainThread]: python version: 3.12.7
+[0m12:34:40.169131 [info ] [MainThread]: python path: C:\Users\diptinder.chhabra\courses\dbtlearning\dbtenv\Scripts\python.exe
+[0m12:34:40.169131 [info ] [MainThread]: os info: Windows-11-10.0.22631-SP0
+[0m12:34:40.182047 [info ] [MainThread]: Using profiles dir at C:\Users\diptinder.chhabra\.dbt
+[0m12:34:40.182047 [info ] [MainThread]: Using profiles.yml file at C:\Users\diptinder.chhabra\.dbt\profiles.yml
+[0m12:34:40.183017 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\diptinder.chhabra\courses\dbtlearning\ecommerce_analytics\dbt_project.yml
+[0m12:34:40.274365 [info ] [MainThread]: Configuration:
+[0m12:34:40.276282 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m12:34:40.276785 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m12:34:40.277227 [info ] [MainThread]: Required dependencies:
+[0m12:34:40.277227 [debug] [MainThread]: Executing "git --help"
+[0m12:34:40.380479 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m12:34:40.380479 [debug] [MainThread]: STDERR: "b''"
+[0m12:34:40.380479 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m12:34:40.380479 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m12:34:40.380479 [info ] [MainThread]: [31m1 check failed:[0m
+[0m12:34:40.380479 [info ] [MainThread]: Profile loading failed for the following reason:
+Runtime Error
+  The profile 'ecommerce_analytics' does not have a target named 'UAT'. The valid target names for this profile are:
+   - dev
+   - uat
+
+
+[0m12:34:40.380479 [debug] [MainThread]: Command `dbt debug` failed at 12:34:40.380479 after 0.42 seconds
+[0m12:34:40.380479 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023606782780>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023605C26540>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023605C26510>]}
+[0m12:34:40.380479 [debug] [MainThread]: Flushing usage events
+[0m12:34:41.012405 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:34:58.500831 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A281E2B680>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A284A20EC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A284A21D30>]}
+
+
+============================== 12:34:58.506340 | 469b0550-db62-4e19-a5cd-0854c27b529a ==============================
+[0m12:34:58.506340 [info ] [MainThread]: Running with dbt=1.10.13
+[0m12:34:58.506340 [debug] [MainThread]: running dbt with arguments {'use_colors': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\diptinder.chhabra\\.dbt', 'write_json': 'True', 'log_format': 'default', 'warn_error': 'None', 'log_path': 'C:\\Users\\diptinder.chhabra\\courses\\dbtlearning\\ecommerce_analytics\\logs', 'partial_parse': 'True', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'use_experimental_parser': 'False', 'version_check': 'True', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'no_print': 'None', 'invocation_command': 'dbt init', 'printer_width': '80', 'target_path': 'None'}
+[0m12:34:58.530637 [info ] [MainThread]: Setting up your profile.
+[0m12:36:14.920733 [info ] [MainThread]: Profile ecommerce_analytics written to C:\Users\diptinder.chhabra\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m12:36:14.920733 [debug] [MainThread]: Command `dbt init` succeeded at 12:36:14.920733 after 76.63 seconds
+[0m12:36:14.920733 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A28487DAF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A284A21B20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A286F61C10>]}
+[0m12:36:14.920733 [debug] [MainThread]: Flushing usage events
+[0m12:36:15.711807 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:36:35.948917 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DF0331B620>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DF0089BFB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DF03142B40>]}
+
+
+============================== 12:36:35.964542 | 57a9c769-df58-458c-ace1-ccc25c2ff9c6 ==============================
+[0m12:36:35.964542 [info ] [MainThread]: Running with dbt=1.10.13
+[0m12:36:35.964542 [debug] [MainThread]: running dbt with arguments {'no_print': 'None', 'target_path': 'None', 'profiles_dir': 'C:\\Users\\diptinder.chhabra\\.dbt', 'invocation_command': 'dbt debug', 'printer_width': '80', 'warn_error': 'None', 'log_path': 'C:\\Users\\diptinder.chhabra\\courses\\dbtlearning\\ecommerce_analytics\\logs', 'fail_fast': 'False', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'use_experimental_parser': 'False', 'version_check': 'True', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'log_format': 'default', 'use_colors': 'True', 'cache_selected_only': 'False', 'write_json': 'True'}
+[0m12:36:35.983743 [info ] [MainThread]: dbt version: 1.10.13
+[0m12:36:35.983743 [info ] [MainThread]: python version: 3.12.7
+[0m12:36:35.983743 [info ] [MainThread]: python path: C:\Users\diptinder.chhabra\courses\dbtlearning\dbtenv\Scripts\python.exe
+[0m12:36:35.994250 [info ] [MainThread]: os info: Windows-11-10.0.22631-SP0
+[0m12:36:35.996421 [info ] [MainThread]: Using profiles dir at C:\Users\diptinder.chhabra\.dbt
+[0m12:36:35.996421 [info ] [MainThread]: Using profiles.yml file at C:\Users\diptinder.chhabra\.dbt\profiles.yml
+[0m12:36:35.996421 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\diptinder.chhabra\courses\dbtlearning\ecommerce_analytics\dbt_project.yml
+[0m12:36:36.100460 [info ] [MainThread]: Configuration:
+[0m12:36:36.101254 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m12:36:36.101254 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m12:36:36.102264 [info ] [MainThread]: Required dependencies:
+[0m12:36:36.103079 [debug] [MainThread]: Executing "git --help"
+[0m12:36:36.216198 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m12:36:36.216198 [debug] [MainThread]: STDERR: "b''"
+[0m12:36:36.216198 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m12:36:36.216198 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m12:36:36.216198 [info ] [MainThread]: [31m1 check failed:[0m
+[0m12:36:36.216198 [info ] [MainThread]: Profile loading failed for the following reason:
+Runtime Error
+  The profile 'ecommerce_analytics' does not have a target named 'UAT'. The valid target names for this profile are:
+   - dev
+
+
+[0m12:36:36.216198 [debug] [MainThread]: Command `dbt debug` failed at 12:36:36.216198 after 0.46 seconds
+[0m12:36:36.216198 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DF036B2570>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DF02E23E30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DF02E23E60>]}
+[0m12:36:36.216198 [debug] [MainThread]: Flushing usage events
+[0m12:36:36.828851 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:57:50.847905 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002ADD24875F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002ADD2F9CE90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002ADD2F9F050>]}
+
+
+============================== 18:57:50.870482 | 5668e5b0-85fc-4c24-82f3-49e4da6b1609 ==============================
+[0m18:57:50.870482 [info ] [MainThread]: Running with dbt=1.10.13
+[0m18:57:50.870482 [debug] [MainThread]: running dbt with arguments {'profiles_dir': 'C:\\Users\\diptinder.chhabra\\.dbt', 'target_path': 'None', 'printer_width': '80', 'invocation_command': 'dbt seed', 'no_print': 'None', 'warn_error': 'None', 'static_parser': 'True', 'fail_fast': 'False', 'log_path': 'C:\\Users\\diptinder.chhabra\\courses\\dbtlearning\\ecommerce_analytics\\logs', 'send_anonymous_usage_stats': 'True', 'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'version_check': 'True', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'log_format': 'default', 'use_colors': 'True', 'cache_selected_only': 'False', 'write_json': 'True'}
+[0m18:57:50.887987 [error] [MainThread]: Encountered an error:
+Runtime Error
+  The profile 'ecommerce_analytics' does not have a target named 'UAT'. The valid target names for this profile are:
+   - dev
+[0m18:57:50.889778 [debug] [MainThread]: Command `dbt seed` failed at 18:57:50.889778 after 0.42 seconds
+[0m18:57:50.891124 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002ADD0367590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002ADD2B2B9B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002ADD35D91F0>]}
+[0m18:57:50.891124 [debug] [MainThread]: Flushing usage events
+[0m18:57:51.689327 [debug] [MainThread]: An error was encountered while trying to flush usage events
